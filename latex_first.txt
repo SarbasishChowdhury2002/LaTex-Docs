@@ -1,0 +1,92 @@
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage{graphicx}   % for images
+\usepackage{amsmath}    % for math symbols
+\usepackage{multirow}   % for advanced tables
+\usepackage{array}      % for table alignment
+
+\title{My First LaTeX Document}
+\author{Sarbasish Chowdhury}
+\date{\today}
+
+\begin{document}
+	
+	\maketitle
+	
+	\section{Introduction}
+	This is my first document written in \LaTeX.  
+	I will demonstrate headings, subheadings, tables, mathematical symbols, and images.
+	
+	\subsection{Subsection Example}
+	This is a subsection. LaTeX automatically numbers sections.
+	
+	\subsubsection{Subsubsection Example}
+	This is a subsubsection. Notice how the numbering is nested.
+	
+	\section{Mathematical Symbols}
+	Some common equations and symbols:
+	
+	\[
+	E = mc^2
+	\]
+	
+	\[
+	\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+	\]
+	
+	\[
+	\alpha, \beta, \gamma, \delta, \infty, \sum_{i=1}^n i = \frac{n(n+1)}{2}
+	\]
+	
+	\section{Tables}
+	Here is a simple table:
+	
+	\begin{tabular}{|c|c|c|}
+		\hline
+		\textbf{Roll No} & \textbf{Name} & \textbf{Marks} \\
+		\hline
+		1 & Alice & 85 \\
+		2 & Bob   & 90 \\
+		3 & Carol & 88 \\
+		\hline
+	\end{tabular}
+	
+	\subsection{Table Inside a Table}
+	We can also create a table inside another table cell:
+	
+	\begin{tabular}{|c|c|}
+		\hline
+		Student & Details \\
+		\hline
+		Alice & 
+		\begin{tabular}{|c|c|}
+			\hline
+			Subject & Marks \\
+			\hline
+			Math & 85 \\
+			Science & 90 \\
+			\hline
+		\end{tabular} \\
+		\hline
+	\end{tabular}
+	
+	\section{Including Images}
+	Here is how to include an image (make sure the image file is in the same folder as `.tex` file):
+	
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.7\textwidth]{example-image} % replace with your image name
+		\caption{Sample Image}
+	\end{figure}
+	
+	\section{Conclusion}
+	This document demonstrated:
+	\begin{itemize}
+		\item Headings and subheadings
+		\item Mathematical symbols
+		\item Tables and nested tables
+		\item Images
+	\end{itemize}
+	
+\end{document}
