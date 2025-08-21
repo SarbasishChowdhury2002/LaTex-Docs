@@ -1,0 +1,115 @@
+\documentclass[12pt]{article}
+
+% Packages
+\usepackage{graphicx}   % for images
+\usepackage{amsmath}    % for math symbols
+\usepackage{multirow}   % for advanced tables
+\usepackage{array}      % for table alignment
+\usepackage{geometry}   % for margins
+\geometry{a4paper, margin=1in}
+
+\title{Applications of \LaTeX{} in Scientific Writing}
+\author{Sarbasish Chowdhury}
+\date{\today}
+
+\begin{document}
+	
+	\maketitle
+	
+	\section{Introduction}
+	\LaTeX{} is a high-quality typesetting system that is widely used in scientific, academic, and technical writing.  
+	Unlike traditional word processors, it separates content from formatting, allowing writers to focus on structure and clarity.
+	
+	\section{Importance of \LaTeX}
+	\subsection{Advantages}
+	Some of the major advantages of using \LaTeX{} are:
+	\begin{itemize}
+		\item Professional formatting of research papers, theses, and reports.
+		\item Easy handling of mathematical equations.
+		\item Automatic numbering of sections, figures, and tables.
+		\item Simple referencing and bibliography management.
+	\end{itemize}
+	
+	\subsection{Applications}
+	\LaTeX{} is extensively used in:
+	\begin{enumerate}
+		\item Academic research papers (IEEE, ACM, Elsevier).
+		\item Scientific books and technical reports.
+		\item Presentations (via Beamer).
+		\item Mathematical problem-solving documents.
+	\end{enumerate}
+	
+	\section{Mathematics with \LaTeX}
+	Equations are one of the most powerful features of \LaTeX.  
+	
+	\subsection{Basic Formula}
+	The famous Einstein’s energy-mass relation:
+	\[
+	E = mc^2
+	\]
+	
+	\subsection{Summation and Integration}
+	An example of summation:
+	\[
+	\sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+	\]
+	
+	An example of integration:
+	\[
+	\int_{0}^{\infty} e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+	\]
+	
+	\section{Tables in \LaTeX}
+	Tables help present structured data effectively.
+	
+	\subsection{Simple Table}
+	\begin{tabular}{|c|c|c|}
+		\hline
+		\textbf{Roll No} & \textbf{Name} & \textbf{Marks} \\
+		\hline
+		1 & Alice & 85 \\
+		2 & Bob   & 90 \\
+		3 & Carol & 88 \\
+		\hline
+	\end{tabular}
+	
+	\subsection{Nested Table (Table inside Table)}
+	\begin{tabular}{|c|c|}
+		\hline
+		Student & Details \\
+		\hline
+		Alice & 
+		\begin{tabular}{|c|c|}
+			\hline
+			Subject & Marks \\
+			\hline
+			Math & 85 \\
+			Science & 90 \\
+			\hline
+		\end{tabular} \\
+		\hline
+	\end{tabular}
+	
+	\section{Including Images}
+	Figures can be easily inserted into a document.  
+	For example, Figure~\ref{fig:sample} shows a sample image.
+	
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.5\textwidth]{example-image} % replace with your image filename
+		\caption{Sample Scientific Diagram}
+		\label{fig:sample}
+	\end{figure}
+	
+	\section{Conclusion}
+	In this report, we demonstrated the use of:
+	\begin{itemize}
+		\item Headings and subheadings for structured writing.
+		\item Mathematical equations and symbols.
+		\item Tables, including nested tables.
+		\item Images with captions.
+	\end{itemize}
+	
+	Thus, \LaTeX{} proves to be a powerful tool for scientific writing and documentation.
+	
+\end{document}
